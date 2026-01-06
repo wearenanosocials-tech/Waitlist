@@ -13,7 +13,7 @@ export default function Header() {
             <div className="container-wide">
                 <div className="header-content">
                     <div className="logo-wrapper">
-                        <Image src="/logo.png" alt="Nano" className="logo-large" width={120} height={60} />
+                        <Image src="/logo.png" alt="Nano" className="logo-large" width={160} height={60} />
                     </div>
                     <nav className="nav-links">
                         <button className="header-cta" onClick={scrollToForm}>Get Early Access</button>

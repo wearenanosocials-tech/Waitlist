@@ -549,7 +549,7 @@ export default function AdminDashboard() {
                                             Email
                                         </th>
                                         <th style={{ padding: '1.25rem 1.5rem', textAlign: 'left', fontWeight: '700', fontSize: '0.85rem', textTransform: 'uppercase', letterSpacing: '0.05em', color: '#666666' }}>
-                                            WhatsApp
+                                            WhatsApp 
                                         </th>
                                         <th style={{ padding: '1.25rem 1.5rem', textAlign: 'left', fontWeight: '700', fontSize: '0.85rem', textTransform: 'uppercase', letterSpacing: '0.05em', color: '#666666' }}>
                                             Joined Date
